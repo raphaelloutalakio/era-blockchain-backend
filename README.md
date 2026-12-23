@@ -1,3 +1,15 @@
+# ERA — Blockchain Backend
+
+Historical Web3 smart-contract development repository for the ERA / HOMINIDS ecosystem. The package uses Solidity, Hardhat, OpenZeppelin, Ethers, TypeScript and the ZetaChain toolkit.
+
+## Project context
+
+- [HOMINIDS documentation](https://github.com/raphaelloutalakio/hominids-docs)
+- [ERA frontend](https://github.com/raphaelloutalakio/era-frontend)
+- [Official 2023 ZetaChain BTC Challenge result](https://www.zetachain.com/blog/btc-challenge-hackathon-winner-hominids)
+
+The original Hardhat template instructions are retained below as historical development notes. Network names, tool versions, deployment addresses and test commands may be outdated; review them in an isolated test environment before use. Never commit private keys, recovery phrases or `.env` files. No live contract deployment or audit is asserted here.
+
 # Template for a ZetaChain Hardhat Project
 
 This is a simple Hardhat template that provides a starting point for developing
